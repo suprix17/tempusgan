@@ -62,7 +62,7 @@ docs/paper_figures/            manuscript figures
 Python 3.10+. CUDA is used when available.
 
 ```bash
-git clone https://github.com/subodhdhabalia/tempusgan.git
+git clone https://github.com/suprix17/tempusgan.git
 cd tempusgan
 python -m venv .venv
 .venv\Scripts\activate
