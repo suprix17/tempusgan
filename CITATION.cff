@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "TempusGAN: Time-aware generative modelling of pharmaceutical release kinetics"
+message: If you use this software, please cite it as below.
+type: software
+authors:
+  - family-names: Abdalla
+    given-names: Youssef
+  - family-names: Dhabalia
+    given-names: Subodh
+    email: subodhdhabalia@gmail.com
+  - family-names: Taub
+    given-names: Marissa
+  - family-names: Hilton
+    given-names: Eleanor
+  - family-names: Akkaraju
+    given-names: Priya
+  - family-names: Milanovic
+    given-names: Alexander
+  - family-names: Orlu
+    given-names: Mine
+  - family-names: Basit
+    given-names: Abdul W.
+  - family-names: Cook
+    given-names: Michael T.
+  - family-names: Chakraborti
+    given-names: Tapabrata
+  - family-names: Shorthouse
+    given-names: David
+abstract: >-
+  TempusGAN is a time-aware variational-adversarial model for generating
+  high-fidelity pharmaceutical time series such as drug-release kinetics.
+  It combines convolutional feature extractors with linear-attention
+  transformers inside a VAE-WGAN-GP framework.
+license: MIT
+version: 1.0.0
+date-released: "2026-09-13"
+repository-code: "https://github.com/subodhdhabalia/tempusgan"

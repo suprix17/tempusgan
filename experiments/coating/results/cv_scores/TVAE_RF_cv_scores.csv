@@ -1,0 +1,6 @@
+Iteration,R2 Score,MAE,MSE,Best Model Parameters
+1,0.5734269124677132,0.13120742052783405,0.03363478730689227,"{'n_estimators': 100, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 40, 'bootstrap': True}"
+2,0.6388471381429066,0.14120604536895295,0.02840340861379509,"{'n_estimators': 300, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_features': 'log2', 'max_depth': 40, 'bootstrap': True}"
+3,0.7090608550892683,0.12784393426001775,0.02567304137865766,"{'n_estimators': 100, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 40, 'bootstrap': True}"
+4,0.6309562582642745,0.14283032396353493,0.03774500739887633,"{'n_estimators': 100, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_features': 'log2', 'max_depth': 50, 'bootstrap': False}"
+5,0.46276195116391816,0.13164079771632325,0.04181744787421525,"{'n_estimators': 400, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 20, 'bootstrap': False}"

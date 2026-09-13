@@ -1,0 +1,6 @@
+Iteration,R2 Score,MAE,MSE,Best Model Parameters
+1,0.8120897473801585,0.09566993174036549,0.014816502879297064,"{'subsample': 0.5, 'reg_lambda': 1, 'reg_alpha': 0, 'n_estimators': 400, 'min_child_weight': 2, 'max_depth': 3, 'learning_rate': 0.01, 'gamma': 0, 'booster': 'gbtree'}"
+2,0.8263644690131083,0.0896112488522053,0.013655826818410953,"{'subsample': 0.5, 'reg_lambda': 1, 'reg_alpha': 0, 'n_estimators': 400, 'min_child_weight': 2, 'max_depth': 3, 'learning_rate': 0.01, 'gamma': 0, 'booster': 'gbtree'}"
+3,0.813602869152219,0.09495495525648795,0.01644804879929938,"{'subsample': 0.5, 'reg_lambda': 1, 'reg_alpha': 0, 'n_estimators': 400, 'min_child_weight': 2, 'max_depth': 3, 'learning_rate': 0.01, 'gamma': 0, 'booster': 'gbtree'}"
+4,0.7399904518155787,0.1205769374100108,0.026593222456072388,"{'subsample': 0.5, 'reg_lambda': 1, 'reg_alpha': 0, 'n_estimators': 400, 'min_child_weight': 2, 'max_depth': 3, 'learning_rate': 0.01, 'gamma': 0, 'booster': 'gbtree'}"
+5,0.6765752677497681,0.11026131762687048,0.02517468171029093,"{'subsample': 0.5, 'reg_lambda': 1, 'reg_alpha': 0, 'n_estimators': 400, 'min_child_weight': 2, 'max_depth': 3, 'learning_rate': 0.01, 'gamma': 0, 'booster': 'gbtree'}"

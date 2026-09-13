@@ -1,0 +1,6 @@
+Iteration,R2 Score,MAE,MSE,Best Model Parameters
+1,0.6249321398150071,0.13659297453655259,0.029573660579369304,"{'weights': 'distance', 'p': 3, 'n_neighbors': np.int64(11), 'algorithm': 'auto'}"
+2,0.6480688545736496,0.13654477556571334,0.02767815289089683,"{'weights': 'distance', 'p': 3, 'n_neighbors': np.int64(6), 'algorithm': 'ball_tree'}"
+3,0.5983209555740072,0.15058162316786414,0.03544494753929483,"{'weights': 'distance', 'p': 3, 'n_neighbors': np.int64(13), 'algorithm': 'kd_tree'}"
+4,0.7073007910654041,0.13314192860771543,0.029936651289410185,"{'weights': 'distance', 'p': 3, 'n_neighbors': np.int64(5), 'algorithm': 'ball_tree'}"
+5,0.46132111855806157,0.12496884870366215,0.041929599168267134,"{'weights': 'distance', 'p': 2, 'n_neighbors': np.int64(2), 'algorithm': 'brute'}"

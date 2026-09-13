@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tempusgan"
+version = "1.0.0"
+description = "TempusGAN: time-aware variational-adversarial synthesis of pharmaceutical release kinetics."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Subodh Dhabalia" },
+  { name = "Youssef Abdalla" },
+]
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "scikit-learn>=1.1",
+  "torch>=2.0",
+]
+
+[project.optional-dependencies]
+experiments = [
+  "xgboost>=1.6",
+  "lightgbm>=4.0",
+  "ngboost>=0.4",
+  "matplotlib>=3.7",
+  "seaborn>=0.12",
+  "scipy>=1.10",
+  "openpyxl>=3.1",
+  "tqdm>=4.64",
+]
+baselines = [
+  "ctgan>=0.9",
+  "sdv>=1.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

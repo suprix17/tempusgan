@@ -1,0 +1,6 @@
+Iteration,R2 Score,MAE,MSE,Best Model Parameters
+1,0.2965869168120183,0.19476034244627385,0.055463296052689556,"{'subsample': 0.7, 'reg_lambda': 0.01, 'reg_alpha': 0.01, 'n_estimators': 100, 'min_child_samples': 40, 'max_depth': 20, 'learning_rate': 0.01, 'colsample_bytree': 0.9}"
+2,0.8182060343399811,0.09408846713586988,0.014297459152371194,"{'subsample': 0.9, 'reg_lambda': 0.1, 'reg_alpha': 0.01, 'n_estimators': 400, 'min_child_samples': 10, 'max_depth': 20, 'learning_rate': 0.01, 'colsample_bytree': 0.9}"
+3,0.5914521265190258,0.15208097217715733,0.03605106650140826,"{'subsample': 0.4, 'reg_lambda': 0.1, 'reg_alpha': 0.001, 'n_estimators': 150, 'min_child_samples': 10, 'max_depth': 5, 'learning_rate': 0.01, 'colsample_bytree': 0.9}"
+4,0.6597577872553226,0.1400598816265321,0.03479924839547734,"{'subsample': 0.4, 'reg_lambda': 0.01, 'reg_alpha': 0.001, 'n_estimators': 400, 'min_child_samples': 10, 'max_depth': 20, 'learning_rate': 0.01, 'colsample_bytree': 0.7}"
+5,0.7266698384331376,0.093228165619952,0.021275428664324792,"{'subsample': 0.9, 'reg_lambda': 0.001, 'reg_alpha': 0.01, 'n_estimators': 150, 'min_child_samples': 10, 'max_depth': 5, 'learning_rate': 0.1, 'colsample_bytree': 0.7}"
